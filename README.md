@@ -36,8 +36,6 @@ Takes about an hour on 2 CPU cores. Seeds are fixed (42 and 1, 7, 42, 123, 2024)
 
 | File | Contents |
 |---|---|
-| `results.json` | every number reported in the paper |
+| `results.json` | every number reported in the paper. Running the notebook in full also writes keys for the development experiments, which the four-page paper does not report |
 | `Table_I_fully_nested.csv` | Table I: fully nested out-of-fold performance by drug, with the baseline-variables-only comparator |
 | `Table_S2_youden_operating_point.csv` | recall, specificity and precision at the Youden operating point |
-
-Note that the notebook also runs development experiments that are not in the four-page paper; those write additional keys into `results.json`.

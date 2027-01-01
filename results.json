@@ -1467,5 +1467,19 @@
    "AUC fully nested": "0.646 \u00b1 0.024",
    "Difference": 0.015
   }
+ ],
+ "probable_ac_started": [
+  {
+   "Drug": "Doxorubicin",
+   "cohort": 399,
+   "period starts after paclitaxel ended": 10,
+   "of those, ~4-week form": 6
+  },
+  {
+   "Drug": "Cyclophosphamide",
+   "cohort": 402,
+   "period starts after paclitaxel ended": 10,
+   "of those, ~4-week form": 6
+  }
  ]
 }

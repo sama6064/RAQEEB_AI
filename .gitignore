@@ -4,3 +4,6 @@
 !Table_S2_youden_operating_point.csv
 .ipynb_checkpoints/
 __pycache__/
+
+# generated figures
+fig*.png
